@@ -1,0 +1,12 @@
+SET 3 – JAVA PROGRAMMING (TASKS 1–10)
+
+10 separate beginner-friendly Java programs are included.
+Each task folder contains Main.java and README.txt with sample output and a short explanation.
+
+How to run:
+1. Extract this ZIP.
+2. Open a task folder in VS Code.
+3. Run Main.java.
+4. Run each task separately because each program uses the class name Main.
+
+Change the sample input values near the beginning of Main.java to practise.
